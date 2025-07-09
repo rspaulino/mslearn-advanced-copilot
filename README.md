@@ -58,7 +58,37 @@ Finally, verify the new endpoint is working by trying it out by going to the `/d
 
 🚀 Congratulations, through the exercise, you haven't only used copilot to generate code but also done it in an interactive and fun way! You can use GitHub Copilot to not only generate code, but write documentation, test your applications and more.
 
+## 🚀 Getting Started
 
+Follow these steps to run the project locally:
+
+1. **Clone the repository**
+   ```sh
+   git clone https://github.com/MicrosoftDocs/mslearn-advanced-copilot.git
+   cd mslearn-advanced-copilot
+   ```
+
+2. **Build and start the dev container**  
+   If using [GitHub Codespaces](https://github.com/features/codespaces) or VS Code Dev Containers, open the project in your dev container.  
+   The container will automatically install dependencies.
+
+3. **Run the application**
+   - If not started automatically, run:
+     ```sh
+     uvicorn main:app --reload --host 0.0.0.0 --port 8000
+     ```
+   - Or, if using the dev container, the server should be running at [http://localhost:8000](http://localhost:8000).
+
+4. **Access the API documentation**
+   - Open your browser and go to [http://localhost:8000/docs](http://localhost:8000/docs) to view and interact with the API.
+
+5. **Run tests**
+   ```sh
+   pytest
+   ```
+
+**Note:**  
+All dependencies are listed in [requirements.txt](requirements.txt). The API serves weather data from [weather.json](weather.json).
 
 # Legal Notices
 
